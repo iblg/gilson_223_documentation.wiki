@@ -1,5 +1,9 @@
 The table below contains common GSIOC commands. 
 
+These commands can be entered using the GSIOC Utility (icon in the toolbar of the computer's Desktop).
+
+You can incorporate them into your Methods using the GSIOC Task (`Auxilary/GSIOC`).
+
 _Note: the instrument ID is (by default) 10 for the 223 Autosampler and 30 for the Minipuls3 peristaltic pump._
 
 _Note: Buffered commands make the instrument do something. Immediate commands tell the instrument to give you information._
