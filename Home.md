@@ -14,8 +14,6 @@
 
 ```
 
-# Kimlab Autosampler Documentation
-
 ## Human safety considerations
 
 There are three major risks associated with this instrument: chemical exposure, pinches/crushes, and needle sticks.
