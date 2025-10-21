@@ -13,7 +13,7 @@
 
 
 ```
-##Super-user
+## Super-user
 
 Ian Billinge (ian.billinge@yale.edu). Please contact Ian with any questions, feedback, or to request training.
 
